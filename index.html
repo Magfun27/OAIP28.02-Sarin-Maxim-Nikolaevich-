@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Задание 1</p>
+    {% if (a >= b and a <= c) or (a <= b and a >= c) %}
+        <p>Среднее число: {{ a }}</p>
+    {% elif (b >= a and b <= c) or (b <= a and b >= c) %}
+        <p>Среднее число: {{ b }}</p>
+    {% else %}
+        <p>Среднее число: {{ c }}</p>
+    {% endif %}
+
+</body>
+</html>

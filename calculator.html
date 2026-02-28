@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Задание 2</p>
+     {% if op == '+' %}
+        <p>{{ num1 }} + {{ num2 }} = {{ num1 + num2 }}</p>
+    
+    {% elif op == '-' %}
+        <p>{{ num1 }} - {{ num2 }} = {{ num1 - num2 }}</p>
+    
+    {% elif op == '*' %}
+        <p>{{ num1 }} * {{ num2 }} = {{ num1 * num2 }}</p>
+    
+    {% elif op == ':' %}
+        {% if num2 == 0 %}
+            <p>Ошибка: деление на ноль</p>
+        {% else %}
+            <p>{{ num1 }} : {{ num2 }} = {{ num1 / num2 }}</p>
+        {% endif %}
+    
+    {% elif op == '^' %}
+        <p>{{ num1 }} ^ {{ num2 }} = {{ num1 ** num2 }}</p>
+    
+    {% else %}
+        <p>Ошибка: неизвестная операция</p>
+    {% endif %}
+</body>
+</html>
